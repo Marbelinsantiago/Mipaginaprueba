@@ -14,7 +14,7 @@ header {
 
 button {
     padding: 10px 20px;
-    background: yellow;
+    background: lime;  /* antes era amarillo */
     color: black;
     border: none;
     cursor: pointer;
